@@ -1,0 +1,54 @@
+h1{
+ text-align:center;
+ color: aquamarine;
+ background-color: darkslategrey;
+}
+
+button{
+    background-color: aquamarine;
+}
+
+#box1{
+    background-color: aquamarine;
+    position: inline;
+    
+    height: 100px;
+    width: 100px;
+    
+    
+
+
+}
+#box2{
+    background-color: rgb(255, 127, 176);
+     position: inline;
+
+    height: 100px;
+    width: 100px;
+  
+    border: 2px solid rgb(0, 255, 76);
+
+
+}
+#box3{
+    background-color: rgb(255, 185, 127);
+     position: inline;
+
+    height: 100px;
+    width: 100px;
+    
+    border: 2px solid rgb(157, 255, 0);
+
+}
+
+#box4{
+    background-color: rgb(255, 185, 127);
+     position: inline;
+    height: 100px;
+    width: 100px;
+       
+}
+body{
+    background-color: rgb(233, 10, 147);
+}
+
